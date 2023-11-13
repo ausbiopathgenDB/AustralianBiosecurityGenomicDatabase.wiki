@@ -45,5 +45,3 @@
 ## Goatpox virus
 ## Lumpy skin disease virus
 ## Sheeppox virus
-## Lumpy skin disease virus
-## Sheeppox virus
