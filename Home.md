@@ -2,7 +2,7 @@
 
 The Notifiable Virus Compendium (NVC) is a useful companion resource for the Australian Biosecurity Genomic Database. 
 
-Here you can find information specific to the viruses listed in the database to assist with data analysis and help determine if a notifiable disease is detectable in your high-throughput sequencing reads. 
+Here you can find information specific to the viruses listed in the database to facilitate data analysis and help assess whether your high-throughout sequencing results indicate the presence of a notifiable disease in Australia. 
 
 Where available, the following information has been provided for each of the virus species: 
 * The host species and associated notifiable animal disease
