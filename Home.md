@@ -7,8 +7,10 @@ Here you can find information specific to the viruses listed in the database to 
 Where available, the following information has been provided for each of the virus species: 
 * The host species and associated notifiable animal disease
 * Virus genome classification and size
-* Australian Veterinary Emergency Plan (AUSVETPLAN)
+* National Center for Biotechnology Information (NCBI) taxonomy ID and reference sequence accession numbers
 * Australian Reference Laboratory
+* Australian Veterinary Emergency Plan (AUSVETPLAN)
 * Diagnostic manuals provided by the World Organisation for Animal Health (WOAH; formerly, OIE)
 * Disease datasheet from the Centre for Agriculture and Biosciences International (CABI)
 * Taxonomy report by the International Committee on Taxonomy of Viruses (ICTV)
+* Genotype information and species demarcation criteria 
