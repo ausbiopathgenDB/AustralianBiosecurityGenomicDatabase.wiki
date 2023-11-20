@@ -2,7 +2,7 @@
 ## Avastrovirus 3
 * Abbreviation: DAstV
 * Also known as: Duck astrovirus
-* ICTV binomial nomenclature: Duck astrovirus
+* ICTV binomial nomenclature: _Duck astrovirus_
 * Disease: Duck viral hepatitis (DVH) types II and III
 * Host: Avian
 * Genome: +ssRNA, linear, non-segmented
