@@ -1,7 +1,7 @@
 # Asfivirus
 ## African swine fever virus
 * Abbreviation: ASFV
-* ICTV binomial nomenclature: African swine fever virus
+* ICTV binomial nomenclature: _African swine fever virus_
 * Disease: African swine fever 
 * Host: Swine (transmitted by soft ticks) 
 * Genome: dsDNA, linear, non-segmented
