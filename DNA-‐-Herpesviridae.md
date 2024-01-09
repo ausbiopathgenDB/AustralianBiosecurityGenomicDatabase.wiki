@@ -1,7 +1,7 @@
 # Alphaherpesvirinae
 ## Mardivirus
 ### Anatid alphaherpesvirus 1
-* Abbreviation: AnHV-1
+* Abbreviation: AnAHV-1 or AnHV-1
 * Also known as: 
 	* Anatid herpesvirus 1
 	* Duck enteritis virus (DVEV)
