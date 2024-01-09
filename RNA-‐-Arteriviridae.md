@@ -28,7 +28,7 @@
 * Size: 14-16kb 
 * NCBI Tax ID: 2499680
 * NCBI RefSeq: NC_043487
-* AusVetPlan: https://animalhealthaustralia.com.au/download/1661/
+* AUSVETPLAN: https://animalhealthaustralia.com.au/download/1661/
 * WOAH: https://www.woah.org/app/uploads/2021/03/3-08-06-prrs.pdf
 * ICTV: https://ictv.global/report/chapter/arteriviridae/arteriviridae/betaarterivirus
 * Genotype info: 
