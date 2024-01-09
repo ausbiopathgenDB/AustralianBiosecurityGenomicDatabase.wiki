@@ -51,7 +51,7 @@
 * Size: ~143kb
 * NCBI Tax ID: 10345
 * NCBI RefSeq: NC_006151
-* AusVetPlan: https://animalhealthaustralia.com.au/download/1610/
+* AUSVETPLAN: https://animalhealthaustralia.com.au/download/1610/
 * WOAH: https://www.woah.org/fileadmin/Home/eng/Health_standards/tahm/3.01.02_AUJESZKYS.pdf
 * ICTV: https://ictv.global/report/chapter/orthoherpesviridae/orthoherpesviridae/varicellovirus
 * Genotype info: Genotypes I and II
