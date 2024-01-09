@@ -9,6 +9,7 @@
 * Size: ~8.9kb
 * NCBI Tax ID: 1714619 
 * NCBI RefSeq: NC_001607
+* AUSVETPLAN: https://animalhealthaustralia.com.au//wp-content/uploads/dlm_uploads/AVP_RPB_Collated_V3.6_2018-1.pdf
 * FLI: https://www.fli.de/en/news/animal-disease-situation/bornaviruses/
 * ICTV: https://ictv.global/report/chapter/bornaviridae/bornaviridae/orthobornavirus
 * Genotype info: There are two members of the _Mammalian 1 orthobornavirus_ species: BoDV-1 and BoDV-2
