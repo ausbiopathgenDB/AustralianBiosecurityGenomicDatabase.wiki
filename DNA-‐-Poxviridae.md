@@ -24,7 +24,7 @@
 * Size: ~150kb
 * NCBI Tax ID: 186805
 * NCBI RefSeq: NC_004003 
-* AusVetPlan: https://animalhealthaustralia.com.au/download/1690/
+* AUSVETPLAN: https://animalhealthaustralia.com.au/download/1690/
 * WOAH: https://www.woah.org/fileadmin/Home/eng/Health_standards/tahm/2.07.13_S_POX_G_POX.pdf
 * CABI: https://www.cabidigitallibrary.org/doi/10.1079/cabicompendium.81538
 * ICTV: https://ictv.global/report/chapter/poxviridae/poxviridae/capripoxvirus
@@ -39,7 +39,7 @@
 * Size: ~150kb
 * NCBI Tax ID: 59509
 * NCBI RefSeq: NC_003027
-* AusVetPlan: https://animalhealthaustralia.com.au/download/1653/
+* AUSVETPLAN: https://animalhealthaustralia.com.au/download/1653/
 * WOAH: https://www.woah.org/fileadmin/Home/eng/Health_standards/tahm/3.04.12_LSD.pdf
 * CABI: https://www.cabidigitallibrary.org/doi/10.1079/cabicompendium.76779 
 * ICTV: https://ictv.global/report/chapter/poxviridae/poxviridae/capripoxvirus
@@ -54,7 +54,7 @@
 * Size: ~150kb
 * NCBI Tax ID: 10266
 * NCBI RefSeq: NC_004002
-* AusVetPlan: https://animalhealthaustralia.com.au/download/1690/
+* AUSVETPLAN: https://animalhealthaustralia.com.au/download/1690/
 * WOAH: https://www.woah.org/fileadmin/Home/eng/Health_standards/tahm/2.07.13_S_POX_G_POX.pdf
 * CABI: https://www.cabidigitallibrary.org/doi/10.1079/cabicompendium.64145
 * ICTV: https://ictv.global/report/chapter/poxviridae/poxviridae/capripoxvirus
