@@ -9,7 +9,7 @@
 * NCBI Tax ID: 10497
 * NCBI RefSeq: NC_001659
 * Australian Reference Laboratory: CSIRO-ACDP (David Williams)
-* AusVetPlan: https://animalhealthaustralia.com.au/download/1606/
+* AUSVETPLAN: https://animalhealthaustralia.com.au/download/1606/
 * WOAH: https://www.woah.org/fileadmin/Home/eng/Health_standards/tahm/3.08.01_ASF.pdf
 * ICTV: https://ictv.global/report/chapter/asfarviridae/asfarviridae
 * Genotype info: 24 distinct genotypes
