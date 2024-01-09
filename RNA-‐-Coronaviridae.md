@@ -11,7 +11,7 @@
 * Size: 28.5 - 30kb
 * NCBI Tax ID: 11149
 * NCBI RefSeq: NC_038861
-* AusVetPlan: https://animalhealthaustralia.com.au/download/1703/
+* AUSVETPLAN: https://animalhealthaustralia.com.au/download/1703/
 * WOAH: https://www.woah.org/fileadmin/Home/fr/Health_standards/tahm/3.09.10_TRANSMISS_GASTRO.pdf
 * ICTV: https://ictv.global/report/chapter/coronaviridae/coronaviridae/alphacoronavirus
 * Genotype info: 
@@ -28,7 +28,7 @@
 * Size: 28kb
 * NCBI Tax ID: 28295
 * NCBI RefSeq: NC_003436
-* AusVetPlan: https://animalhealthaustralia.com.au/download/8976/
+* AUSVETPLAN: https://animalhealthaustralia.com.au/download/8976/
 * WOAH: https://www.woah.org/fileadmin/Home/fr/Media_Center/docs/pdf/factsheet_PEDV.pdf
 * ICTV: https://ictv.global/report/chapter/coronaviridae/coronaviridae/alphacoronavirus
 * Genotype info: Three genotypes exist: G1-1 subgroup, G1-3 subgroup, and Group 3 (Source: https://doi.org/10.3389/fvets.2020.00435)
