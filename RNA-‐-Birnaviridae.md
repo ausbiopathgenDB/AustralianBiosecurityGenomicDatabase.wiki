@@ -11,7 +11,7 @@
 * NCBI RefSeq: 
 	* SegA: NC_004178
 	* SegB: NC_004179
-* AusVetPlan: https://animalhealthaustralia.com.au/download/1643/
+* AUSVETPLAN: https://animalhealthaustralia.com.au/download/1643/
 * WOAH: https://www.woah.org/fileadmin/Home/eng/Health_standards/tahm/3.03.12_IBD.pdf
 * ICTV: https://ictv.global/report/chapter/birnaviridae/birnaviridae/avibirnavirus
 * Demarcation criteria: Phylogenetic comparison of either the middle third of the VP2 gene (Source: https://doi.org/10.1007/s007050050404) or the 5’ extremity of the VP1 gene (Source: https://doi.org/10.1099/vir.0.81184-0). 
