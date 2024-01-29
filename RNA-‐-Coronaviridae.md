@@ -1,10 +1,9 @@
 # Alphacoronavirus
 ## Alphacoronavirus 1
-* Abbreviation: TGEV
 * Also known as: 
 	* Transmissible gastroenteritis virus
 	* Porcine transmissible gastroenteritis coronavirus
-* ICTV binomial nomenclature: _Alphacoronavirus 1_
+* Abbreviation: TGEV
 * Disease: Transmissible gastroenteritis
 * Host: Swine
 * Genome: ssRNA, linear with 8 proteins
@@ -21,7 +20,6 @@
 
 ## Porcine epidemic diarrhea virus
 * Abbreviation: PEDV
-* ICTV binomial nomenclature: _Porcine epidemic diarrhea virus_
 * Disease: Porcine epidemic diarrhea 
 * Host: Swine
 * Genome: ssRNA, linear with 6 proteins
