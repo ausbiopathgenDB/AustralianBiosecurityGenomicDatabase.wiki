@@ -1,8 +1,7 @@
 # Aphthovirus
 ## Foot-and-mouth disease virus
-* Abbreviation: FMDV
 * Also known as: Hoof and mouth disease virus
-* ICTV binomial nomenclature: _Foot-and-mouth disease virus_
+* Abbreviation: FMDV
 * Disease: Foot and mouth disease (vesicular lesions)
 	* Clinically indistinguishable from swine vesicular disease (genus _Enterovirus_) and vesicular disease in pigs caused by Seneca Valley virus (genus _Senecavirus_)
 * Host: Multiple - mainly cloven-hoofed animals
@@ -24,13 +23,12 @@
 		* are less than 10% divergent in 2C+3CD aa sequence
 		* share a common genome organization
 		* share a natural host range 
-	* However, in order to differentiate the different FMDV serotypes, phylogenetic comparison of the VP1 nucleotide sequence with other FMDV VP1 sequences is required (Source: WOAH). 
+	* However, in order to differentiate the different FMDV serotypes, phylogenetic comparison of the VP1 nucleotide sequence with other FMDV VP1 sequences is required. (Source: WOAH) 
 
 # Avihepatovirus
 ## Avihepatovirus A
-* Abbreviation: DHAV
 * Also known as: Duck hepatitis A virus
-* ICTV binomial nomenclature: _Avihepatovirus A_
+* Abbreviation: DHAV
 * Disease: Duck viral hepatitis (DVH) type I
 * Host: Avian
 * Genome: +ssRNA, linear, non-segmented
@@ -42,13 +40,12 @@
 * Genotype info: 
 	* 3 genotypes (DHAV-1, DHAV-2 and DHAV-3)
 	* DHAV-1 is the most prevalent 
-* Demarcation criteria: _Avihepatovirus A_ is the only species in the genus. Differentiation of the genotypes can be achieved via phylogenetic comparison of a 467bp region of the 3D gene (WOAH), however, recent studies suggest the whole genome sequence provides the most accurate results (Source: https://doi.org/10.1016/j.virusres.2023.199216)
+* Demarcation criteria: _Avihepatovirus A_ is the only species in the genus. Differentiation of the genotypes can be achieved via phylogenetic comparison of a 467bp region of the 3D gene (Source: WOAH), however, recent studies suggest the whole genome sequence provides the most accurate results. (Source: https://doi.org/10.1016/j.virusres.2023.199216)
 
 # Enterovirus
 ## Enterovirus B
-* Abbreviation: SVDV
 * Also known as: Swine vesicular disease virus (variant of coxsackievirus B5)
-* ICTV binomial nomenclature: _Enterovirus B_
+* Abbreviation: SVDV
 * Disease: Swine vesicular disease 
 	* Clinically indistinguishable from foot-and-mouth disease (genus _Aphthovirus_) and vesicular disease in pigs caused by Seneca Valley virus (genus _Senecavirus_)
 * Host: Swine
@@ -76,11 +73,10 @@
 
 # Senecavirus
 ## Senecavirus A
-* Abbreviation: SVV
 * Also known as: 
-	* Seneca Valley virus (SVV)
+	* Seneca Valley virus
 	* Senecavirus A1
-* ICTV binomial nomenclature: _Senecavirus A_
+* Abbreviation: SVV
 * Disease: Vesicular disease 
 	* Clinically indistinguishable from foot-and-mouth disease (genus _Aphthovirus_), swine vesicular disease (genus _Enterovirus_), vesicular exanthema of swine (family _Caliciviridae_, genus _Vesivirus_), and vesicular stomatitis (family _Rhabdoviridae_, genus _Vesiculovirus_)
 * Host: Swine
@@ -95,11 +91,10 @@
 
 # Teschovirus
 ## Teschovirus A
-* Abbreviation: PTV or TV A
 * Also known as: 
 	* Porcine teschovirus
 	* Porcine enterovirus serotype 1
-* ICTV binomial nomenclature: _Teschovirus A_
+* Abbreviation: PTV or TV A
 * Disease: Porcine enteroviral encephalomyelitis; swine paralysis; teschovirus encephalomyelitis (PTV 1 infection); Teschen/Talfan disease (other PTVs)
 * Host: Pigs and wild boars
 * Genome: +ssRNA, linear, non-segmented with P1, P2 and P3 regions
