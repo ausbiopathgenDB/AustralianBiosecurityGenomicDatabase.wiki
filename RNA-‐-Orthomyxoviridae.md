@@ -1,12 +1,11 @@
-# Alphainfluenzavirus
+# Influenzavirus A
 ## Influenza A virus
-* Abbreviation: FLUAV
 * Also known as: 
 	* Influenza virus type A
 	* Avian influenza virus
 	* Equine influenza virus
 	* Swine influenza virus
-* ICTV binomial nomenclature: _Influenza A virus_
+* Abbreviation: FLUAV
 * Disease: Influenza (bird flu/horse flu/pig flu)
 * Host: Multiple; notifiable in birds, horses and pigs
 * Genome: -ssRNA, linear, 8 segments (1 - 8, or: PB2, PB1, PA, HA, NP, NA, M, NS)
@@ -33,4 +32,4 @@
 		* E.g. A/chicken/Novosibirsk/65/2005 (H5N1)
 	* In order to determine the HA and NA subtype, the CDC's Iterative Refinement Meta-Assembler (IRMA) program can be used with HTS reads: https://wonder.cdc.gov/amd/flu/irma/ 
 	* Each AUSVETPLAN has more information about subtypes in the different host animals and their occurrence in Australia. 
-* Demarcation criteria: _Influenza A virus_ is the only species currently recognised in its genus, which is comprised of a cluster of strains that replicate as a continuous lineage and can genetically reassort with each other. Therefore, although 16 different HA subtypes and nine different NA subtypes are recognized among influenza viruses A replicating in birds, separate species designations have not been accorded to these subtypes. All isolates are capable of reassortment (Source: ICTV). 
+* Demarcation criteria: _Influenza A virus_ is the only species currently recognised in its genus, which is comprised of a cluster of strains that replicate as a continuous lineage and can genetically reassort with each other. Therefore, although 16 different HA subtypes and nine different NA subtypes are recognized among influenza viruses A replicating in birds, separate species designations have not been accorded to these subtypes. All isolates are capable of reassortment. (Source: ICTV)
