@@ -1,8 +1,7 @@
 # Alphaarterivirus
 ## Alphaarterivirus equid
-* Abbreviation: EAV
 * Also known as: Equine arteritis virus
-* ICTV binomial nomenclature: _Alphaarterivirus equid_
+* Abbreviation: EAV
 * Disease: Equine viral arteritis 
 * Host: Equids 
 * Genome: +ssRNA, non-segmented 
@@ -16,12 +15,11 @@
 
 # Betaarterivirus
 ## Betaarterivirus suid 1
-* Abbreviation: PRRSV
 * Also known as: 
 	* Porcine reproductive and respiratory syndrome virus
 	* Swine infertility and respiratory syndrome virus
 	* Lelystad virus 
-* ICTV binomial nomenclature: _Betaarterivirus suid 1_
+* Abbreviation: PRRSV
 * Disease: Porcine reproductive and respiratory syndrome (blue ear disease)
 * Host: Swine
 * Genome: +ssRNA, non-segmented 
