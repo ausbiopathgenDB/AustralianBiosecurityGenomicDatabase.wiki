@@ -1,8 +1,9 @@
 # Phlebovirus
-## Rift Valley fever virus
+## Phlebovirus riftense
+* Also known as: 
+	* Rift Valley fever virus
+	* Rift Valley fever phlebovirus
 * Abbreviation: RVFV
-* Also known as: Rift Valley fever phlebovirus
-* ICTV binomial nomenclature: _Phlebovirus riftense_
 * Disease: Rift Valley fever 
 * Host: Cattle, buffalo, sheep, goats, and camels (transmitted via mosquitoes and infected tissue)
 * Genome: -ssRNA, enveloped with 3 segments (L, M and S) coding for 6 proteins 
@@ -16,5 +17,5 @@
 * WOAH: https://www.woah.org/fileadmin/Home/eng/Health_standards/tahm/3.01.18_RVF.pdf
 * CABI: https://www.cabidigitallibrary.org/doi/10.1079/cabicompendium.66184
 * ICTV: https://ictv.global/report/chapter/phenuiviridae/phenuiviridae/phlebovirus
-* Genotype info: RVFV consists of a single serotype and low genetic diversity (Source: WOAH)
-* Demarcation criteria: Less than 95% identity in the amino acid sequence of the RdRp (Source: ICTV)
+* Genotype info: RVFV consists of a single serotype and low genetic diversity. (Source: WOAH)
+* Demarcation criteria: Less than 95% identity in the amino acid sequence of the RdRp. (Source: ICTV)
