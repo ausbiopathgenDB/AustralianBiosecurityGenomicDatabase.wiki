@@ -1,10 +1,9 @@
 # Vesivirus
 ## Vesicular exanthema of swine virus
-* Abbreviation: VESV
 * Also known as: 
 	* Swine vesicular exanthema virus
 	* San Miguel sea lion virus
-* ICTV binomial nomenclature: _Vesicular exanthema of swine virus_
+* Abbreviation: VESV
 * Disease: Vesicular exanthema of swine
 	* In pigs, the clinical disease is indistinguishable from vesicular stomatitis (_Rhabdoviridae_) and foot-and-mouth disease, Seneca Valley virus, and swine vesicular disease (all three are _Picornaviridae_)
 * Host: Swine; marine mammals incl. sea lions
