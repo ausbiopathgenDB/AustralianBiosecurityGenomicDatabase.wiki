@@ -1,8 +1,7 @@
 # Orthopoxvirus
 ## Camelpox virus
-* Abbreviation: CMPV
 * Also known as: Orthopoxvirus cameli virus
-* ICTV binomial nomenclature: _Camelpox virus_
+* Abbreviation: CMPV
 * Disease: Camelpox
 * Host: Dromedary camels, Bactrian camels, Lama guanicoe
 * Genome: dsDNA, linear, non-segmented
@@ -17,7 +16,6 @@
 # Capripoxvirus
 ## Goatpox virus
 * Abbreviation: GPV
-* ICTV binomial nomenclature: _Goatpox virus_
 * Disease: Goat pox 
 * Host: Sheep and goats
 * Genome: dsDNA, linear, non-segmented
@@ -30,9 +28,8 @@
 * ICTV: https://ictv.global/report/chapter/poxviridae/poxviridae/capripoxvirus
 * Demarcation criteria: The criteria of <98% nucleotide identity across the central core of the genome is used to delineate species, whereas >98% identity would indicate separate strains of the same species. (Source: ICTV)
 ## Lumpy skin disease virus
-* Abbreviation: LSDV
 * Also known as: Neethling virus
-* ICTV binomial nomenclature: _Lumpy skin disease virus_
+* Abbreviation: LSDV
 * Disease: Lumpy skin disease
 * Host: Bovine
 * Genome: dsDNA, linear, non-segmented
@@ -47,7 +44,6 @@
 * Demarcation criteria: The criteria of <98% nucleotide identity across the central core of the genome is used to delineate species, whereas >98% identity would indicate separate strains of the same species. (Source: ICTV)
 ## Sheeppox virus
 * Abbreviation: SPV
-* ICTV binomial nomenclature: _Sheeppox virus_
 * Disease: Sheep pox
 * Host: Sheep
 * Genome: dsDNA, linear, non-segmented
