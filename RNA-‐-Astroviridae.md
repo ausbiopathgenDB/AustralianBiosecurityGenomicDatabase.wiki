@@ -1,8 +1,7 @@
 # Avastrovirus
-## Avastrovirus 3
+## Duck astrovirus
+* Also known as: Avastrovirus 3
 * Abbreviation: DAstV
-* Also known as: Duck astrovirus
-* ICTV binomial nomenclature: _Duck astrovirus_
 * Disease: Duck viral hepatitis (DVH) types II and III
 * Host: Avian
 * Genome: +ssRNA, linear, non-segmented
@@ -15,4 +14,4 @@
 * Genotype info: 
 	* Duck astrovirus type 1 (DAstV-1) → causes DVH type II
 	* Duck astrovirus type 2 (DAstV-2) → causes DVH type III
-* Demarcation criteria: Phylogenetic comparison of 434 nt in ORF 1b with other astrovirus sequences can be used to differentiate DAstV-1 and DAstV-2. (Source: https://doi.org/10.1080/03079450802632056)
+* Demarcation criteria: Phylogenetic comparison of 434nt in ORF 1b with other astrovirus sequences can be used to differentiate DAstV-1 and DAstV-2. (Source: https://doi.org/10.1080/03079450802632056)
