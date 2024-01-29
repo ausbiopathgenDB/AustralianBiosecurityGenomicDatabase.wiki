@@ -14,4 +14,4 @@
 * AUSVETPLAN: https://animalhealthaustralia.com.au//wp-content/uploads/dlm_uploads/AVP_RPB_Collated_V3.6_2018-1.pdf
 * MSD: https://www.msdvetmanual.com/generalized-conditions/vesicular-exanthema-of-swine
 * ICTV: https://ictv.global/report/chapter/caliciviridae/caliciviridae/vesivirus
-* Demarcation criteria: Membership of a Vesivirus species is based on phylogenetic differences, subtle variation in genome structure and host range. Phylogenetic comparison should be done with either WGS or the capsid protein amino acid sequence. (Source: https://doi.org/10.3201/eid2108.140900)
+* Demarcation criteria: Membership of a _Vesivirus_ species is based on phylogenetic differences, subtle variation in genome structure and host range. Phylogenetic comparison should be done with either WGS or the capsid protein amino acid sequence. (Source: https://doi.org/10.3201/eid2108.140900)
