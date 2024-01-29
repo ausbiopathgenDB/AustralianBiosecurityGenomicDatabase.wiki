@@ -1,8 +1,9 @@
 # Avibirnavirus
-## Infectious bursal disease virus
+## Avibirnavirus gumboroense
+* Also known as: 
+	* Infectious bursal disease virus
+	* Gumboro virus 
 * Abbreviation: IBDV
-* Also known as: Gumboro virus 
-* ICTV binomial nomenclature: _Avibirnavirus gumboroense_
 * Disease: Infectious bursal disease (very virulent and exotic antigenic variant forms)
 * Host: Avian
 * Genome: dsRNA, linear, 2 segments (A and B)
